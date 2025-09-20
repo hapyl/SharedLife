@@ -1,0 +1,4 @@
+name: SharedLife
+version: '1.0-SNAPSHOT'
+main: me.hapyl.life.Main
+api-version: '1.21'
